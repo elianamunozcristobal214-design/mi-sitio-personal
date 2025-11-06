@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Sitio Personal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Hola, soy <span class="resaltado">Tu Nombre</span></h1>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Soy una persona apasionada por la tecnología y el desarrollo web.
+         Este es mi primer sitio web hecho desde cero.</p>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <ul>
+        <li>Página web personal</li>
+        <li>Aplicación móvil de tareas</li>
+        <li>Diseño de interfaces</li>
+      </ul>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form id="form-contacto">
+        <label for="nombre">Nombre:</label>
+        <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+
+        <label for="email">Email:</label>
+        <input id="email" name="email" type="email" placeholder="tuemail@ejemplo.com" required />
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Mi Sitio Personal | Desarrollado con ☕ y código</p>
+    <button id="modoOscuroBtn">Modo Oscuro</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
